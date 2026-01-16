@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+
+# macOS cruft
+.DS_Store
+
+# Generated artifacts
+HMM_Project_Report.pdf
+belief_evolution.png
+experiment_results.png
+results_table.txt
